@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "title": "Se7en",
+        "text": "Two detectives hunt a serial killer who murders people based on the seven deadly sins."
+    },
+    {
+        "id": 2,
+        "title": "Zodiac",
+        "text": "A cartoonist and a journalist obsessively chase an unidentified serial killer terrorizing San Francisco."
+    },
+    {
+        "id": 3,
+        "title": "Gone Girl",
+        "text": "A husband becomes the prime suspect when his wife disappears and the media turns his life into a circus."
+    },
+    {
+        "id": 4,
+        "title": "Shutter Island",
+        "text": "A US Marshal investigates a missing patient at an isolated psychiatric hospital and uncovers a disturbing truth about himself."
+    },
+    {
+        "id": 5,
+        "title": "The Silence of the Lambs",
+        "text": "A young FBI trainee must earn the trust of an imprisoned cannibal genius to catch another serial killer."
+    },
+    {
+        "id": 6,
+        "title": "Prisoners",
+        "text": "A desperate father takes the law into his own hands when his daughter goes missing and the police hit dead ends."
+    },
+    {
+        "id": 7,
+        "title": "Memento",
+        "text": "A man with short-term memory loss hunts his wife's killer using tattoos, notes, and Polaroid photographs."
+    },
+    {
+        "id": 8,
+        "title": "The Girl with the Dragon Tattoo",
+        "text": "A disgraced journalist and a brilliant hacker investigate a decades-old disappearance in a wealthy family."
+    },
+    {
+        "id": 9,
+        "title": "Knives Out",
+        "text": "A famous detective investigates the suspicious death of a wealthy crime novelist at his family estate."
+    },
+    {
+        "id": 10,
+        "title": "The Sixth Sense",
+        "text": "A child psychologist treats a boy who claims he can see dead people, unaware of the truth about himself."
+    },
+    {
+        "id": 11,
+        "title": "Fight Club",
+        "text": "An insomniac office worker forms an underground fight club that spirals into a violent anti-establishment movement."
+    },
+    {
+        "id": 12,
+        "title": "The Usual Suspects",
+        "text": "A con artist recounts the events that led to a deadly harbor explosion and the mysterious crime lord Keyser Soze."
+    },
+    {
+        "id": 13,
+        "title": "L.A. Confidential",
+        "text": "Three morally different LAPD officers collide while investigating corruption and a massacre at a diner."
+    },
+    {
+        "id": 14,
+        "title": "No Country for Old Men",
+        "text": "A hunter stumbles upon two million dollars from a drug deal gone wrong and is tracked by a relentless hitman."
+    },
+    {
+        "id": 15,
+        "title": "Heat",
+        "text": "A master thief and a obsessive detective play a cat-and-mouse game across Los Angeles as both approach a final confrontation."
+    },
+    {
+        "id": 16,
+        "title": "The Departed",
+        "text": "An undercover cop infiltrates the mob while a mole inside the police feeds information back to the same crime boss."
+    },
+    {
+        "id": 17,
+        "title": "Mystic River",
+        "text": "Three childhood friends are reunited when one's daughter is murdered and old wounds resurface in their Boston neighborhood."
+    },
+    {
+        "id": 18,
+        "title": "The Bone Collector",
+        "text": "A quadriplegic forensic expert and a rookie cop race to catch a serial killer leaving cryptic clues at crime scenes."
+    },
+    {
+        "id": 19,
+        "title": "Along Came a Spider",
+        "text": "A detective and forensic psychologist track the kidnapper of a senator's daughter who orchestrates crimes as games."
+    },
+    {
+        "id": 20,
+        "title": "Kiss the Girls",
+        "text": "A detective hunts a collector serial killer who kidnaps women, aided by one escaped victim who can identify him."
+    },
+    {
+        "id": 21,
+        "title": "The Prestige",
+        "text": "Two rival magicians in Victorian London sabotage each other in an escalating obsession over the perfect illusion."
+    },
+    {
+        "id": 22,
+        "title": "Oldboy",
+        "text": "A man imprisoned in a room for 15 years is suddenly released and given five days to find out why."
+    },
+    {
+        "id": 23,
+        "title": "The Machinist",
+        "text": "An emaciated factory worker spirals into paranoia and insomnia after a mysterious figure begins stalking him."
+    },
+    {
+        "id": 24,
+        "title": "Insomnia",
+        "text": "A sleep-deprived detective investigating a murder in Alaska accidentally shoots his partner and tries to cover it up."
+    },
+    {
+        "id": 25,
+        "title": "Nightcrawler",
+        "text": "A driven loner blurs ethical lines filming grisly accidents at night and selling the footage to a desperate news station."
+    },
+    {
+        "id": 26,
+        "title": "Sherlock Holmes",
+        "text": "The legendary detective and Dr. Watson race to stop a occult-obsessed lord from seizing control of Britain."
+    },
+    {
+        "id": 27,
+        "title": "Murder on the Orient Express",
+        "text": "Hercule Poirot investigates a murder aboard a snowed-in luxury train where every passenger seems to be a suspect."
+    },
+    {
+        "id": 28,
+        "title": "The Hound of the Baskervilles",
+        "text": "Sherlock Holmes sends Watson to protect the heir of a cursed family supposedly haunted by a demonic hound."
+    },
+    {
+        "id": 29,
+        "title": "Chinatown",
+        "text": "A private eye investigating adultery uncovers a conspiracy over Los Angeles water rights and a family's dark secret."
+    },
+    {
+        "id": 30,
+        "title": "Who Framed Roger Rabbit",
+        "text": "A toon-hating detective reluctantly helps a cartoon rabbit framed for murder in a city where humans and toons coexist."
+    },
+    {
+        "id": 31,
+        "title": "Basic Instinct",
+        "text": "A detective becomes dangerously entangled with a seductive crime novelist suspected of ice-pick murders."
+    },
+    {
+        "id": 32,
+        "title": "The Fugitive",
+        "text": "A surgeon wrongly convicted of killing his wife escapes custody to hunt the real one-armed murderer."
+    },
+    {
+        "id": 33,
+        "title": "Shutter",
+        "text": "A photographer begins seeing ghostly shadows in his pictures after a hit-and-run that killed a young woman."
+    },
+    {
+        "id": 34,
+        "title": "Orphan",
+        "text": "A grieving couple adopts a strangely mature nine-year-old girl whose behavior grows increasingly disturbing."
+    },
+    {
+        "id": 35,
+        "title": "The Call",
+        "text": "A 911 operator takes a call from a kidnapped teenager and races against time to guide her escape."
+    },
+    {
+        "id": 36,
+        "title": "Identity",
+        "text": "Ten strangers stranded at a motel are killed off one by one while a convicted murderer awaits execution elsewhere."
+    },
+    {
+        "id": 37,
+        "title": "Secret Window",
+        "text": "A reclusive writer is accused of plagiarism by a strange farmer who gradually terrorizes him into madness."
+    },
+    {
+        "id": 38,
+        "title": "The Game",
+        "text": "A wealthy financier receives a mysterious birthday gift: a live-action game that consumes and destroys his entire life."
+    },
+    {
+        "id": 39,
+        "title": "A Walk Among the Tombstones",
+        "text": "A retired detective hunts two serial kidnappers targeting the wives of drug dealers in New York."
+    },
+    {
+        "id": 40,
+        "title": "Wind River",
+        "text": "A wildlife tracker and an FBI agent investigate the rape and murder of a young woman on a frozen Native American reservation."
+    }
+]
